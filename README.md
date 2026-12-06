@@ -1,6 +1,4 @@
-- 👀  ## About Me
-
-I'm a self-taught Web Developer and Designer with over 15 years of hands-on experience in web development, design, and website management.
+ - 👀 I'm a self-taught Web Developer and Designer with over 15 years of hands-on experience in web development, design, and website management.
 
 Since starting my journey in 2011, I've worked with a variety of platforms and technologies, including WordPress, Shopify, WildApricot, PHP, and JavaScript. My experience also extends to web hosting administration, WHM/cPanel management, server configuration, website maintenance, and troubleshooting.
 
