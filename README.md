@@ -9,7 +9,7 @@ I'm continuously expanding my skills and exploring new areas of development, wit
 **15+ years of experience. Self-taught. Always learning. Always building.**
 
 - 🌱 I currently work as a Senior Dev and I manage my own tiny hosting company lol - https://hollerhost.com/
-- 💞️ I love building custom projects
+- 💞️ I love building custom projects, I am currently learning Python
 - 📫 Reach me by email archer201977@gmail.com
 
 <!---
